@@ -1,0 +1,201 @@
+StudentID,Name,Department,Semester,Subject,Marks,Attendance,Gender,Result
+S001,Vikram K.,Commerce,2,Electronics,77,77,Male,Pass
+S002,Pooja E.,Electronics,1,Python,30,100,Male,Fail
+S003,Amit T.,Commerce,1,Accounts,92,68,Male,Pass
+S004,Sonal E.,Commerce,2,Statistics,32,57,Male,Fail
+S005,Nikhil S.,Physics,5,Physics,44,78,Male,Pass
+S006,Isha R.,Electronics,3,Statistics,35,86,Female,Fail
+S007,Isha A.,Mathematics,6,Python,92,85,Female,Pass
+S008,Meera Y.,Computer Science,6,Statistics,94,66,Male,Pass
+S009,Aditya X.,Mathematics,3,Electronics,32,100,Male,Fail
+S010,Rohit K.,Computer Science,2,Statistics,85,100,Female,Pass
+S011,Riya A.,Electronics,2,Electronics,90,52,Male,Pass
+S012,Neha E.,Electronics,1,Accounts,69,97,Male,Pass
+S013,Pooja F.,Commerce,2,Electronics,34,75,Female,Fail
+S014,Amit C.,Mathematics,1,Electronics,62,97,Female,Pass
+S015,Kavita X.,Electronics,5,Accounts,65,82,Male,Pass
+S016,Vikram O.,Commerce,6,Electronics,88,81,Female,Pass
+S017,Vikram X.,Commerce,6,Python,39,76,Female,Fail
+S018,Kavita M.,Computer Science,2,Python,33,88,Female,Fail
+S019,Deepak Z.,Physics,3,Statistics,79,79,Female,Pass
+S020,Sneha W.,Computer Science,4,Electronics,42,84,Male,Pass
+S021,Sneha E.,Mathematics,5,Python,77,58,Male,Pass
+S022,Simran P.,Electronics,6,Statistics,53,100,Male,Pass
+S023,Deepak J.,Commerce,3,Physics,32,94,Female,Fail
+S024,Rahul G.,Mathematics,1,Python,60,57,Female,Pass
+S025,Arjun H.,Commerce,4,Physics,68,53,Female,Pass
+S026,Rahul I.,Commerce,1,Accounts,68,82,Male,Pass
+S027,Sneha N.,Electronics,6,Statistics,63,77,Male,Pass
+S028,Aditya B.,Computer Science,4,Statistics,78,71,Male,Pass
+S029,Rohit V.,Computer Science,5,Python,71,91,Female,Pass
+S030,Meera O.,Electronics,6,Accounts,37,100,Female,Fail
+S031,Sneha T.,Commerce,1,Statistics,70,55,Female,Pass
+S032,Amit N.,Commerce,3,Electronics,78,50,Female,Pass
+S033,Rahul D.,Commerce,6,Python,93,74,Female,Pass
+S034,Karan A.,Mathematics,3,Python,41,88,Female,Pass
+S035,Amit F.,Commerce,3,Physics,95,56,Female,Pass
+S036,Ankit L.,Commerce,3,Statistics,61,91,Female,Pass
+S037,Sonal Y.,Mathematics,3,Physics,56,90,Male,Pass
+S038,Sonal V.,Electronics,5,Physics,88,98,Male,Pass
+S039,Neha Z.,Commerce,2,Python,31,56,Male,Fail
+S040,Nikhil W.,Commerce,3,Statistics,35,76,Female,Fail
+S041,Ankit Q.,Physics,2,Electronics,45,59,Female,Pass
+S042,Rahul Q.,Physics,2,Electronics,37,60,Female,Fail
+S043,Pooja F.,Computer Science,3,Physics,36,50,Female,Fail
+S044,Ankit H.,Computer Science,6,Statistics,54,62,Male,Pass
+S045,Priya E.,Commerce,5,Statistics,83,91,Female,Pass
+S046,Kavita J.,Mathematics,2,Electronics,86,62,Male,Pass
+S047,Nikhil Y.,Physics,4,Statistics,89,91,Female,Pass
+S048,Meera P.,Electronics,4,Accounts,92,70,Female,Pass
+S049,Deepak H.,Commerce,4,Accounts,91,57,Male,Pass
+S050,Sneha G.,Mathematics,4,Statistics,67,100,Male,Pass
+S051,Arjun E.,Electronics,6,Accounts,57,57,Male,Pass
+S052,Meera M.,Commerce,2,Statistics,61,56,Female,Pass
+S053,Neha S.,Computer Science,3,Python,70,82,Female,Pass
+S054,Riya E.,Physics,5,Electronics,40,62,Male,Pass
+S055,Ankit A.,Mathematics,5,Physics,65,89,Female,Pass
+S056,Rahul A.,Computer Science,4,Accounts,31,95,Male,Fail
+S057,Aditya W.,Mathematics,1,Accounts,69,79,Female,Pass
+S058,Meera C.,Mathematics,2,Statistics,91,85,Female,Pass
+S059,Kavita G.,Physics,6,Accounts,69,57,Female,Pass
+S060,Arjun L.,Computer Science,1,Accounts,58,86,Female,Pass
+S061,Simran O.,Electronics,3,Statistics,53,91,Male,Pass
+S062,Arjun M.,Physics,4,Electronics,81,77,Female,Pass
+S063,Karan W.,Commerce,5,Python,46,58,Male,Pass
+S064,Sonal N.,Electronics,3,Accounts,69,91,Male,Pass
+S065,Kavita M.,Physics,1,Physics,91,93,Female,Pass
+S066,Sonal Q.,Electronics,4,Accounts,37,66,Male,Fail
+S067,Simran D.,Electronics,3,Electronics,75,59,Male,Pass
+S068,Priya K.,Electronics,2,Python,38,77,Female,Fail
+S069,Amit Q.,Physics,1,Python,38,69,Female,Fail
+S070,Sneha U.,Electronics,1,Accounts,73,74,Female,Pass
+S071,Priya G.,Physics,6,Accounts,88,72,Female,Pass
+S072,Aditya K.,Commerce,2,Statistics,38,99,Female,Fail
+S073,Kavita W.,Computer Science,1,Physics,58,70,Male,Pass
+S074,Arjun N.,Electronics,3,Statistics,62,82,Female,Pass
+S075,Deepak Z.,Commerce,6,Accounts,40,83,Female,Pass
+S076,Kavita C.,Mathematics,5,Python,94,95,Male,Pass
+S077,Ankit U.,Mathematics,1,Accounts,64,59,Male,Pass
+S078,Karan B.,Commerce,5,Physics,38,53,Male,Fail
+S079,Neha T.,Physics,6,Electronics,43,85,Female,Pass
+S080,Riya Z.,Mathematics,6,Electronics,31,87,Male,Fail
+S081,Kavita M.,Mathematics,6,Accounts,41,99,Male,Pass
+S082,Vikram V.,Electronics,2,Physics,47,78,Female,Pass
+S083,Ankit F.,Physics,2,Physics,72,96,Female,Pass
+S084,Pooja K.,Mathematics,5,Physics,80,51,Male,Pass
+S085,Riya V.,Mathematics,5,Accounts,82,79,Male,Pass
+S086,Deepak B.,Physics,2,Physics,70,96,Male,Pass
+S087,Meera G.,Commerce,2,Python,33,90,Female,Fail
+S088,Nikhil S.,Electronics,2,Statistics,85,99,Male,Pass
+S089,Isha Q.,Electronics,1,Python,46,94,Male,Pass
+S090,Arjun W.,Physics,6,Electronics,74,95,Female,Pass
+S091,Isha U.,Commerce,1,Electronics,89,66,Female,Pass
+S092,Deepak X.,Mathematics,5,Python,46,73,Male,Pass
+S093,Neha D.,Commerce,4,Statistics,95,81,Male,Pass
+S094,Neha R.,Electronics,2,Python,76,82,Female,Pass
+S095,Rahul P.,Computer Science,6,Electronics,36,99,Male,Fail
+S096,Karan I.,Mathematics,1,Accounts,74,60,Male,Pass
+S097,Pooja C.,Electronics,2,Accounts,85,98,Female,Pass
+S098,Ankit E.,Mathematics,3,Electronics,56,98,Female,Pass
+S099,Arjun I.,Physics,6,Physics,59,85,Male,Pass
+S100,Karan I.,Commerce,4,Accounts,76,89,Male,Pass
+S101,Vikram N.,Commerce,1,Statistics,75,96,Male,Pass
+S102,Priya T.,Physics,2,Statistics,54,69,Male,Pass
+S103,Vikram W.,Mathematics,5,Accounts,54,94,Female,Pass
+S104,Meera S.,Mathematics,3,Statistics,49,100,Female,Pass
+S105,Riya Q.,Mathematics,6,Statistics,86,85,Male,Pass
+S106,Sonal U.,Computer Science,4,Electronics,94,70,Male,Pass
+S107,Ankit I.,Commerce,6,Accounts,42,64,Male,Pass
+S108,Meera I.,Computer Science,2,Physics,50,72,Male,Pass
+S109,Ankit E.,Electronics,2,Accounts,44,88,Female,Pass
+S110,Arjun D.,Mathematics,5,Electronics,67,57,Female,Pass
+S111,Sonal Y.,Electronics,5,Statistics,67,69,Female,Pass
+S112,Meera P.,Physics,2,Python,48,58,Male,Pass
+S113,Meera Y.,Computer Science,6,Physics,72,69,Female,Pass
+S114,Rahul C.,Mathematics,6,Statistics,69,59,Female,Pass
+S115,Rahul M.,Physics,2,Statistics,58,51,Female,Pass
+S116,Pooja G.,Physics,5,Accounts,71,67,Male,Pass
+S117,Deepak I.,Computer Science,2,Physics,59,97,Male,Pass
+S118,Kavita F.,Mathematics,5,Physics,40,83,Female,Pass
+S119,Amit E.,Physics,5,Accounts,44,98,Female,Pass
+S120,Kavita X.,Mathematics,2,Python,64,69,Male,Pass
+S121,Simran Z.,Computer Science,2,Electronics,71,88,Male,Pass
+S122,Nikhil K.,Commerce,1,Accounts,87,82,Female,Pass
+S123,Kavita Y.,Electronics,2,Python,79,75,Male,Pass
+S124,Amit Q.,Computer Science,4,Statistics,68,84,Female,Pass
+S125,Arjun M.,Mathematics,4,Electronics,68,84,Female,Pass
+S126,Neha S.,Commerce,6,Statistics,67,60,Female,Pass
+S127,Neha P.,Computer Science,6,Python,35,56,Female,Fail
+S128,Meera O.,Computer Science,1,Python,31,92,Male,Fail
+S129,Isha P.,Commerce,5,Electronics,81,74,Male,Pass
+S130,Aditya W.,Mathematics,5,Electronics,62,77,Female,Pass
+S131,Riya N.,Computer Science,5,Python,60,100,Male,Pass
+S132,Vikram T.,Physics,4,Accounts,84,64,Female,Pass
+S133,Meera D.,Physics,3,Electronics,31,60,Female,Fail
+S134,Nikhil W.,Computer Science,2,Statistics,89,89,Female,Pass
+S135,Rohit Q.,Commerce,4,Physics,41,69,Female,Pass
+S136,Kavita Z.,Computer Science,6,Physics,44,67,Female,Pass
+S137,Isha N.,Commerce,1,Electronics,35,53,Male,Fail
+S138,Aditya D.,Electronics,5,Physics,44,95,Female,Pass
+S139,Nikhil Z.,Computer Science,6,Python,57,55,Male,Pass
+S140,Neha H.,Electronics,6,Physics,71,51,Male,Pass
+S141,Arjun J.,Mathematics,4,Python,50,99,Male,Pass
+S142,Sonal Q.,Computer Science,3,Statistics,50,74,Female,Pass
+S143,Isha W.,Commerce,5,Accounts,42,95,Female,Pass
+S144,Rahul M.,Computer Science,6,Electronics,95,57,Female,Pass
+S145,Riya V.,Computer Science,2,Accounts,63,95,Female,Pass
+S146,Isha L.,Mathematics,6,Electronics,91,66,Female,Pass
+S147,Priya P.,Electronics,6,Statistics,56,56,Male,Pass
+S148,Rahul Z.,Commerce,4,Statistics,46,79,Male,Pass
+S149,Nikhil R.,Commerce,4,Accounts,37,57,Female,Fail
+S150,Neha J.,Commerce,2,Statistics,42,50,Female,Pass
+S151,Aditya R.,Physics,6,Electronics,85,80,Female,Pass
+S152,Pooja C.,Mathematics,5,Physics,84,70,Male,Pass
+S153,Ankit Z.,Commerce,5,Statistics,70,74,Male,Pass
+S154,Simran B.,Computer Science,4,Physics,35,80,Female,Fail
+S155,Neha E.,Computer Science,2,Physics,67,60,Male,Pass
+S156,Vikram S.,Computer Science,2,Python,61,74,Male,Pass
+S157,Arjun S.,Commerce,5,Physics,60,50,Female,Pass
+S158,Ankit L.,Mathematics,4,Accounts,70,58,Male,Pass
+S159,Rahul S.,Physics,6,Accounts,72,51,Male,Pass
+S160,Riya K.,Commerce,3,Statistics,81,92,Female,Pass
+S161,Ankit M.,Mathematics,4,Physics,40,92,Female,Pass
+S162,Meera V.,Mathematics,1,Accounts,80,81,Female,Pass
+S163,Riya Z.,Mathematics,1,Physics,83,64,Female,Pass
+S164,Neha H.,Physics,2,Electronics,34,84,Male,Fail
+S165,Priya A.,Commerce,4,Python,30,55,Male,Fail
+S166,Sneha I.,Electronics,5,Electronics,56,54,Male,Pass
+S167,Priya I.,Computer Science,6,Python,56,54,Male,Pass
+S168,Meera V.,Computer Science,4,Physics,49,87,Male,Pass
+S169,Isha J.,Commerce,5,Statistics,78,72,Female,Pass
+S170,Priya S.,Physics,4,Electronics,43,97,Female,Pass
+S171,Riya S.,Commerce,3,Electronics,78,57,Female,Pass
+S172,Aditya E.,Mathematics,1,Statistics,43,66,Female,Pass
+S173,Rohit P.,Commerce,5,Python,75,82,Male,Pass
+S174,Kavita X.,Computer Science,2,Electronics,40,79,Female,Pass
+S175,Vikram Y.,Mathematics,1,Physics,89,91,Female,Pass
+S176,Neha I.,Commerce,3,Electronics,92,65,Male,Pass
+S177,Aditya O.,Commerce,5,Statistics,46,55,Male,Pass
+S178,Deepak A.,Computer Science,1,Accounts,54,54,Female,Pass
+S179,Neha R.,Electronics,3,Electronics,76,79,Female,Pass
+S180,Simran X.,Computer Science,5,Accounts,50,76,Male,Pass
+S181,Aditya P.,Computer Science,4,Statistics,41,97,Female,Pass
+S182,Deepak F.,Computer Science,4,Accounts,58,94,Female,Pass
+S183,Pooja S.,Electronics,3,Accounts,40,69,Male,Pass
+S184,Rohit S.,Computer Science,5,Accounts,33,91,Male,Fail
+S185,Karan K.,Commerce,6,Physics,44,100,Female,Pass
+S186,Rohit F.,Commerce,5,Statistics,72,52,Male,Pass
+S187,Meera C.,Commerce,6,Python,63,71,Male,Pass
+S188,Rohit H.,Physics,1,Python,61,100,Female,Pass
+S189,Ankit A.,Commerce,5,Physics,71,82,Female,Pass
+S190,Simran M.,Physics,6,Accounts,67,51,Male,Pass
+S191,Kavita J.,Electronics,3,Statistics,73,78,Female,Pass
+S192,Isha O.,Physics,2,Statistics,39,67,Female,Fail
+S193,Nikhil X.,Computer Science,5,Python,47,71,Male,Pass
+S194,Priya X.,Computer Science,5,Python,52,79,Male,Pass
+S195,Arjun K.,Commerce,6,Statistics,47,89,Male,Pass
+S196,Arjun A.,Commerce,2,Statistics,76,60,Male,Pass
+S197,Nikhil V.,Electronics,5,Statistics,70,63,Male,Pass
+S198,Neha T.,Physics,5,Accounts,66,87,Female,Pass
+S199,Meera T.,Computer Science,6,Python,73,52,Female,Pass
+S200,Simran D.,Physics,4,Accounts,76,65,Male,Pass
